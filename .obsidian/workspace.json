@@ -175,6 +175,7 @@
   },
   "active": "bf750706b3ad40fc",
   "lastOpenFiles": [
+    "public/index.html",
     "node_modules/buffer-from/package.json",
     "node_modules/buffer-builder/buffer-builder.js",
     "node_modules/buffer-builder/LICENSE.txt",
@@ -188,7 +189,6 @@
     "node_modules/braces/LICENSE",
     "node_modules/braces/package.json",
     "node_modules/brace-expansion/index.js",
-    "node_modules/brace-expansion/LICENSE",
     "node_modules/brace-expansion/README.md",
     "node_modules/base64-js/README.md",
     "node_modules/balanced-match/LICENSE.md",
