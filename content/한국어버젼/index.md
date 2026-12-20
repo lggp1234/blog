@@ -5,4 +5,3 @@ lang: ko
 ---
 ```
 Desktop deployment test
-```
