@@ -144,27 +144,17 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "content/Study/Quantum Mechanics 1/Lecture1. Experiments.md",
+                "file": "content/한국어버젼/index.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Lecture1. Experiments"
-            }
-          },
-          {
-            "id": "814e75f6c08ac4b1",
-            "type": "leaf",
-            "state": {
-              "type": "git-view",
-              "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
+              "title": "개요"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
