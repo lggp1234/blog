@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/한국어버젼/1-학업/물리학/30-통계역학/index.md",
+                "file": "content/한국어버젼/1-학업/물리학/02-양자역학/양자역학에서의-수학적-표기법.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "index"
+              "title": "양자역학에서의-수학적-표기법"
             }
           }
         ]
@@ -41,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "파일 탐색기"
@@ -177,12 +179,23 @@
       "templates:템플릿 삽입": false,
       "command-palette:명령어 팔레트 열기": false,
       "bases:새 베이스 생성하기": false,
-      "obsidian-git:Open Git source control": false,
-      "obsidian-excalidraw-plugin:New drawing": false
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "bf750706b3ad40fc",
   "lastOpenFiles": [
+    "node_modules/braces/README.md",
+    "node_modules/argparse/README.md",
+    "node_modules/ansi-truncate/readme.md",
+    "node_modules/braces/index.js",
+    "node_modules/array-iterate/package.json",
+    "node_modules/argparse/argparse.js",
+    "node_modules/ansi-regex/index.js",
+    "node_modules/buffer/package.json",
+    "node_modules/base64-js/LICENSE",
+    "content/한국어버젼/1-학업/물리학/00-고전역학/강의1-뉴턴역학.md",
+    "content/한국어버젼/1-학업/물리학/30-통계역학/index.md",
     "content/한국어버젼/1-학업/물리학/300-열역학/index.md",
     "content/한국어버젼/1-학업/물리학/310-동적이론/index.md",
     "content/한국어버젼/1-학업/물리학/320-평형통계역학/index.md",
@@ -196,7 +209,6 @@
     "content/english/1-study/1-physics/310-kinetictheory/index.md",
     "content/english/1-study/1-physics/300-thermalphysics/index.md",
     "content/english/1-study/1-physics/30-Statistical-Mechanics/index.md",
-    "content/한국어버젼/1-학업/물리학/30-통계역학/index.md",
     "content/index.md",
     "content/english/index.md",
     "content/english/1-study/index.md",
@@ -205,20 +217,10 @@
     "content/한국어버젼/1-학업/수리과학/index.md",
     "content/한국어버젼/1-학업/수리과학/위상수학/index.md",
     "content/한국어버젼/1-학업/물리학/00-0-물리학의 근간 이론/index.md",
-    "content/한국어버젼/1-학업/물리학/index.md",
-    "content/한국어버젼/1-학업/수리과학/위상수학/무제.md",
-    "content/한국어버젼/1-학업/물리학/320-평형통계역학/강의2-미소정준앙상블.md",
-    "content/한국어버젼/1-학업/물리학/320-평형통계역학/강의5-정준앙상블2.md",
     "quartz/components/scripts/textAccordion.inline.ts",
     "content/english/1-study/1-physics/00-0-Fundamental-Series",
     "content/한국어버젼/1-학업/물리학/무제",
     "content/한국어버젼/1-학업/물리학/00-0-물리학의 근간 이론",
-    "content/한국어버젼/99-연습-페이지/무제/무제",
-    "content/한국어버젼/99-연습-페이지/무제",
-    "content/한국어버젼/99-연습-페이지/연습",
-    "content/english/1-study/1-physics/350-furthertopics2-dsncs",
-    "content/english/1-study/1-physics/150-furthertopics1-smp",
-    "content/english/1-study/1-physics/340-non-equilibriumstatisticalmechanics",
     "content/images/옵시디언로고.jpg",
     "content/ko/images 1/옵시디언로고.jpg",
     "quartz/static/icon.png",
